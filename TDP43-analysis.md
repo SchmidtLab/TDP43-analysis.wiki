@@ -1,4 +1,4 @@
-Source code from Schmidt et al., 2018 for:
+Source code for:
 ***
  
 1. * Compiling NTD, RRM and CTD databases from a collection of vertebrate TDP43 homologs (**Steps 1 & 2**) 
